@@ -33,10 +33,13 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import org.koin.androidx.compose.koinViewModel
 import tv.own.owntv.core.backup.BackupManager
 import tv.own.owntv.core.database.entity.SourceEntity
+import tv.own.owntv.core.settings.PlaylistRefresh
 import tv.own.owntv.core.setup.SourceImporter
 import tv.own.owntv.core.setup.displayText
 import tv.own.owntv.core.sync.ImportStage
@@ -141,6 +144,8 @@ fun SetupFlow(
     var restoreSections by remember { mutableStateOf<Set<BackupManager.Section>?>(null) }
     // "Hardware settings from the other device" — answered with the sections, carried like them.
     var restoreDeviceSettings by remember { mutableStateOf(false) }
+    // The bundled free playlist is offered exactly once per first run; a retry/back must not relaunch it.
+    var seedTried by rememberSaveable { mutableStateOf(false) }
 
     // The name field is optional, and the television has always filled a blank one in rather than
     // storing an empty string. Without this the playlist has no name anywhere it is shown.
@@ -151,6 +156,20 @@ fun SetupFlow(
 
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
+    // Fresh install with no playlist anywhere: import the bundled free public list automatically,
+    // so Live TV is not empty after the wizard. It runs on the same M3U path as a manual import; if
+    // the copy fails, this step stays put and the manual cards below still work.
+    LaunchedEffect(step, existing.size) {
+        if (firstRun && step == Step.ADD_CONTENT && !seedTried && existing.isEmpty()) {
+            seedTried = true
+            val seed = withContext(Dispatchers.IO) { copySeedPlaylist(context) }
+            if (seed != null) {
+                importName = defaultPlaylistName
+                vm.startM3u(defaultPlaylistName, seed.absolutePath, "", "", PlaylistRefresh(), false)
+                step = Step.IMPORTING
+            }
+        }
+    }
     // Picking the file does not start the restore — it asks what to take out of it first.
     val pickBackup = rememberBackupFilePicker { uri ->
         scope.launch {
