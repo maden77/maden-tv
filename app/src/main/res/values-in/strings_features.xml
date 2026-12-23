@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Indonesia: baris beranda dan lembar pembaruan aplikasi. -->
+<resources>
+    <string name="home_row_now_trending">Tren terkini</string>
+    <string name="home_row_on_now">Sedang tayang</string>
+    <string name="home_row_continue_movies">Lanjutkan menonton film</string>
+    <string name="home_row_continue_series">Lanjutkan menonton serial</string>
+    <string name="home_row_recent_channels">Saluran terbaru</string>
+    <string name="home_row_favorite_channels">Saluran favorit</string>
+    <string name="home_row_favorite_movies">Film favorit</string>
+    <string name="home_row_favorite_series">Serial favorit</string>
+
+    <string name="update_title">Pembaruan aplikasi</string>
+    <string name="update_checking">Memeriksa pembaruan…</string>
+    <string name="update_whats_new">Apa yang baru</string>
+    <string name="update_downloading">Mengunduh pembaruan… %1$d%%</string>
+    <string name="update_available">Pembaruan tersedia</string>
+    <string name="update_latest">Anda sudah memakai versi terbaru (v%1$s).</string>
+    <string name="update_available_version">Versi %1$s tersedia (Anda memakai v%2$s).</string>
+    <string name="update_installer">Penginstal sistem terbuka setelah unduhan selesai.</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_now">Perbarui sekarang</string>
+    <string name="update_try_again">Coba lagi</string>
+    <string name="update_failed_check">Tidak bisa memeriksa pembaruan.</string>
+    <string name="update_failed_check_http">Server pembaruan mengembalikan HTTP %1$s saat pemeriksaan.</string>
+    <string name="update_no_compatible_apk">Tidak ada paket pembaruan untuk perangkat ini di rilis.</string>
+    <string name="update_invalid_release_response">Server pembaruan mengembalikan deskripsi rilis yang tidak valid.</string>
+    <string name="update_failed_download">Unduhan pembaruan gagal karena permintaan jaringan terputus.</string>
+    <string name="update_failed_download_http">Unduhan pembaruan mengembalikan HTTP %1$s.</string>
+    <string name="update_empty_download">Server pembaruan mengembalikan APK kosong.</string>
+    <string name="update_install_failed">Unduhan pembaruan tidak bisa dibuka oleh penginstal sistem.</string>
+    <string name="update_not_enough_space">Ruang penyimpanan tidak cukup untuk pembaruan. Kosongkan sekitar %1$s lalu coba lagi.</string>
+    <string name="update_damaged_download">Unduhan pembaruan tidak lengkap. Periksa koneksi lalu coba lagi.</string>
+    <string name="update_install_rejected">Penginstal sistem menolak pembaruan: %1$s</string>
+</resources>

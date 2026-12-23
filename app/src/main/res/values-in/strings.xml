@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bahasa Indonesia (values-in) untuk string bersama milik core (tv.own.owntv.core:strings.xml).
+  Kunci yang tidak diterjemahkan di sini otomatis jatuh ke bahasa Inggris default saat resource merge.
+  Placeholder (%1$s, %% dan lainnya) harus tetap sama persis dengan sumber Inggris.
+-->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">maden-tv</string>
+    <string name="common_cancel">Batal</string>
+    <string name="common_back">Kembali</string>
+    <string name="common_save">Simpan</string>
+    <string name="common_edit">Edit</string>
+    <string name="common_delete">Hapus</string>
+    <string name="common_clear">Bersihkan</string>
+    <string name="common_retry">Coba lagi</string>
+    <string name="common_create">Buat</string>
+    <string name="common_reset">Atur ulang</string>
+    <string name="common_done">Selesai</string>
+    <string name="common_ok">OK</string>
+    <string name="common_on">Aktif</string>
+    <string name="common_off">Nonaktif</string>
+    <string name="common_share">Bagikan</string>
+    <string name="common_never">Jangan pernah</string>
+    <string name="common_exit">Keluar</string>
+    <string name="common_resume">Lanjutkan</string>
+    <string name="common_start_over">Mulai ulang</string>
+    <string name="common_name">Nama</string>
+    <string name="common_own_tv_user">Pengguna maden-tv</string>
+    <string name="common_proxy">Proksi</string>
+    <string name="common_title">Judul</string>
+    <string name="common_search_hint">Cari…</string>
+    <string name="common_search">Cari</string>
+    <string name="common_nav_search">Cari</string>
+    <string name="common_nav_home">Beranda</string>
+    <string name="common_nav_live_tv">TV Langsung</string>
+    <string name="common_nav_movies">Film</string>
+    <string name="common_nav_series">Serial</string>
+    <string name="common_nav_downloads">Unduhan</string>
+    <string name="common_nav_guide">Panduan TV</string>
+    <string name="common_nav_guide_short">Panduan</string>
+    <string name="common_nav_library">Pustaka</string>
+    <string name="common_nav_more">Lainnya</string>
+    <string name="common_cast">Cast</string>
+    <string name="common_nav_settings">Pengaturan</string>
+    <string name="shell_no_source">Tanpa sumber</string>
+    <string name="shell_now_playing">Sedang diputar</string>
+    <string name="common_number_grouped"><xliff:g id="count">%1$,d</xliff:g></string>
+    <string name="common_percent"><xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="common_timestamp_minutes"><xliff:g id="minutes">%1$d</xliff:g>:<xliff:g id="seconds">%2$02d</xliff:g></string>
+    <string name="common_timestamp_hours"><xliff:g id="hours">%1$d</xliff:g>:<xliff:g id="minutes">%2$02d</xliff:g>:<xliff:g id="seconds">%3$02d</xliff:g></string>
+    <string name="common_resume_position">Anda berhenti di <xliff:g id="position">%1$s</xliff:g>.</string>
+    <string name="common_resume_prompt">Lanjutkan pemutaran?</string>
+
+    <string name="sync_error_offline">Sepertinya perangkat sedang offline. Periksa koneksi lalu coba lagi.</string>
+    <string name="sync_error_generic">Terjadi kesalahan. Silakan coba lagi.</string>
+    <string name="sync_error_timeout">Server terlalu lama merespons. Silakan coba lagi.</string>
+    <string name="sync_error_unreachable">Server tidak terjangkau. Periksa alamat dan koneksi Anda.</string>
+    <string name="sync_error_connection">Tidak bisa terhubung ke server. Mungkin server sedang down atau alamatnya salah.</string>
+    <string name="sync_error_interrupted">Unduhan dihentikan oleh server. Silakan coba lagi.</string>
+    <string name="sync_error_mac">Portal menolak alamat MAC ini. Periksa MAC (dan tanggal &amp; waktu TV) — atau langganan mungkin sudah habis.</string>
+    <string name="sync_error_invalid_mac">Alamat MAC tidak valid — gunakan format AA:BB:CC:DD:EE:FF</string>
+    <string name="sync_counts_separator">"  ·  "</string>
+    <string name="sync_counts_success">Sinkronisasi berhasil</string>
+    <string name="sync_counts_synced"><xliff:g id="counts">%1$s</xliff:g> tersinkron</string>
+    <string name="sync_import_warnings">Diimpor dengan peringatan: <xliff:g id="phases">%1$s</xliff:g></string>
+    <string name="sync_warning_phase_error"><xliff:g id="phase">%1$s</xliff:g>: <xliff:g id="message">%2$s</xliff:g></string>
+    <plurals name="sync_warning_catalog_shrink">
+        <item quantity="one">Dipertahankan <xliff:g id="stored">%1$d</xliff:g> item lama — impor ini berkurang <xliff:g id="percent">%2$d</xliff:g>%%. Sinkronkan ulang, atau pilih sinkronisasi bersih paksa bila sumber memang menghapusnya.</item>
+        <item quantity="other">Dipertahankan <xliff:g id="stored">%1$d</xliff:g> item lama — impor ini berkurang <xliff:g id="percent">%2$d</xliff:g>%%. Sinkronkan ulang, atau pilih sinkronisasi bersih paksa bila sumber memang menghapusnya.</item>
+    </plurals>
+    <string name="sync_warning_bulk_truncated">Daftar sumber terpotong di tengah, jadi sisanya diambil per kategori. Semua data tetap ada, hanya sinkronisasi ini lebih lama dari biasa.</string>
+    <string name="sync_warning_bulk_truncated_partial">Daftar sumber terpotong dan tidak semua bisa dipulihkan. Sebagian judul mungkin hilang sampai sinkronisasi berikutnya.</string>
+    <plurals name="sync_warning_page_failures">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> halaman sumber gagal; sebagian konten mungkin hilang sampai sinkronisasi berikutnya.</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> halaman sumber gagal; sebagian konten mungkin hilang sampai sinkronisasi berikutnya.</item>
+    </plurals>
+    <string name="sync_remainder_note">Sisa katalog masih disinkronkan di latar belakang — Anda bisa mulai menonton sekarang. Progres tampil di pil kecil di bagian bawah layar.</string>
+    <string name="sync_progress_preparing">Menyiapkan katalog</string>
+    <string name="sync_progress_connecting">Menghubungkan ke sumber…</string>
+    <string name="sync_progress_syncing">Menyinkronkan katalog</string>
+    <string name="sync_progress_percent">Sinkronisasi <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="sync_status_catalog">Menyinkronkan <xliff:g id="source">%1$s</xliff:g></string>
+    <string name="sync_status_catalog_with_counts">Menyinkronkan <xliff:g id="source">%1$s</xliff:g> · <xliff:g id="counts">%2$s</xliff:g></string>
+    <string name="sync_status_epg">Memperbarui panduan · <xliff:g id="source">%1$s</xliff:g></string>
+    <string name="sync_status_epg_with_counts">Memperbarui panduan · <xliff:g id="source">%1$s</xliff:g> · <xliff:g id="counts">%2$s</xliff:g></string>
+    <string name="sync_status_complete">Sinkronisasi selesai · <xliff:g id="source">%1$s</xliff:g></string>
+    <string name="sync_status_complete_with_changes">Sinkronisasi selesai · <xliff:g id="source">%1$s</xliff:g> · <xliff:g id="changes">%2$s</xliff:g></string>
+    <string name="sync_status_failed">Sinkronisasi gagal · <xliff:g id="source">%1$s</xliff:g>: <xliff:g id="reason">%2$s</xliff:g></string>
+    <string name="sync_status_cancelled">Sinkronisasi dibatalkan · <xliff:g id="source">%1$s</xliff:g></string>
+    <string name="sync_status_download">Mengunduh <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="sync_status_download_with_progress">Mengunduh <xliff:g id="title">%1$s</xliff:g> · <xliff:g id="percent">%2$d</xliff:g>%%</string>
+    <string name="sync_status_download_locked">Mengunduh dari kategori terkunci</string>
+    <string name="sync_status_download_locked_with_progress">Mengunduh dari kategori terkunci · <xliff:g id="percent">%1$d</xliff:g>%%</string>
+    <string name="sync_status_trending_starting">Sinkronisasi selesai · <xliff:g id="source">%1$s</xliff:g> · Menyiapkan Tren Terkini</string>
+    <string name="sync_status_trending_detail_waiting">Menunggu respons kandidat TMDB</string>
+    <string name="sync_status_trending_detail_received">Kandidat TMDB · Film: <xliff:g id="movies">%1$d</xliff:g> · Serial: <xliff:g id="series">%2$d</xliff:g></string>
+    <string name="sync_status_trending_detail_preparing">Indeks judul sumber · <xliff:g id="processed">%1$d</xliff:g> / <xliff:g id="total">%2$d</xliff:g></string>
+    <string name="sync_status_trending_detail_movies">Pemeriksaan film: <xliff:g id="checked">%1$d</xliff:g>/<xliff:g id="candidates">%2$d</xliff:g> · cocok: <xliff:g id="matched">%3$d</xliff:g>/<xliff:g id="target">%4$d</xliff:g></string>
+    <string name="sync_status_trending_detail_series">Pemeriksaan serial: <xliff:g id="checked">%1$d</xliff:g>/<xliff:g id="candidates">%2$d</xliff:g> · cocok: <xliff:g id="matched">%3$d</xliff:g>/<xliff:g id="target">%4$d</xliff:g></string>
+    <string name="sync_status_trending_detail_selected">Dipilih · Film: <xliff:g id="movies">%1$d</xliff:g> · Serial: <xliff:g id="series">%2$d</xliff:g> · Beranda: <xliff:g id="home">%3$d</xliff:g></string>
+    <string name="sync_status_trending_detail_completed">Cocok · Film: <xliff:g id="movie_matches">%1$d</xliff:g>/<xliff:g id="movie_candidates">%2$d</xliff:g> · Serial: <xliff:g id="series_matches">%3$d</xliff:g>/<xliff:g id="series_candidates">%4$d</xliff:g></string>
+    <string name="sync_status_trending_preparing">Menyiapkan judul sumber untuk pencocokan cepat</string>
+    <string name="sync_status_trending_matching_movies">Mencocokkan film Tren dengan sumber Anda</string>
+    <string name="sync_status_trending_matching_series">Mencocokkan serial Tren dengan sumber Anda</string>
+    <string name="sync_status_trending_loading_seasons">Memuat musim sumber</string>
+    <string name="sync_status_trending_detail_loading_seasons">Serial diperiksa: <xliff:g id="processed">%1$d</xliff:g>/<xliff:g id="total">%2$d</xliff:g></string>
+    <string name="sync_status_trending_preserved">Pembaruan Tren tidak tersedia · hasil sebelumnya dipertahankan</string>
+    <plurals name="sync_status_trending_received">
+        <item quantity="one">Menerima <xliff:g id="count">%1$d</xliff:g> item Tren terbaru</item>
+        <item quantity="other">Menerima <xliff:g id="count">%1$d</xliff:g> item Tren terbaru</item>
+    </plurals>
+    <plurals name="sync_status_trending_building">
+        <item quantity="one">Membangun Tren Terkini · <xliff:g id="count">%1$d</xliff:g> cocok</item>
+        <item quantity="other">Membangun Tren Terkini · <xliff:g id="count">%1$d</xliff:g> cocok</item>
+    </plurals>
+    <plurals name="sync_status_trending_publishing">
+        <item quantity="one">Menerbitkan Tren Terkini · <xliff:g id="count">%1$d</xliff:g> item</item>
+        <item quantity="other">Menerbitkan Tren Terkini · <xliff:g id="count">%1$d</xliff:g> item</item>
+    </plurals>
+    <plurals name="sync_status_trending_ready">
+        <item quantity="one">Tren Terkini siap · <xliff:g id="count">%1$d</xliff:g> cocok</item>
+        <item quantity="other">Tren Terkini siap · <xliff:g id="count">%1$d</xliff:g> cocok</item>
+    </plurals>
+    <plurals name="sync_status_trending_below_minimum">
+        <item quantity="one">Tren Terkini disembunyikan · hanya <xliff:g id="count">%1$d</xliff:g> cocok</item>
+        <item quantity="other">Tren Terkini disembunyikan · hanya <xliff:g id="count">%1$d</xliff:g> cocok</item>
+    </plurals>
+    <string name="sync_phase_live">TV Langsung</string>
+    <string name="sync_phase_movies">Film</string>
+    <string name="sync_phase_series">Serial</string>
+    <plurals name="sync_count_channels">
+        <item quantity="one"><xliff:g id="count">%1$s</xliff:g> saluran</item>
+        <item quantity="other"><xliff:g id="count">%1$s</xliff:g> saluran</item>
+    </plurals>
+    <plurals name="sync_count_movies">
+        <item quantity="one"><xliff:g id="count">%1$s</xliff:g> film</item>
+        <item quantity="other"><xliff:g id="count">%1$s</xliff:g> film</item>
+    </plurals>
+    <plurals name="sync_count_series">
+        <item quantity="one"><xliff:g id="count">%1$s</xliff:g> serial</item>
+        <item quantity="other"><xliff:g id="count">%1$s</xliff:g> serial</item>
+    </plurals>
+    <plurals name="sync_count_epg">
+        <item quantity="one"><xliff:g id="count">%1$s</xliff:g> entri EPG</item>
+        <item quantity="other"><xliff:g id="count">%1$s</xliff:g> entri EPG</item>
+    </plurals>
+    <plurals name="sync_status_more">
+        <item quantity="one">+<xliff:g id="count">%1$d</xliff:g> sinkronisasi lagi</item>
+        <item quantity="other">+<xliff:g id="count">%1$d</xliff:g> sinkronisasi lagi</item>
+    </plurals>
+    <plurals name="sync_categories_added">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> kategori ditambahkan</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> kategori ditambahkan</item>
+    </plurals>
+    <plurals name="sync_categories_removed">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> kategori dihapus</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> kategori dihapus</item>
+    </plurals>
+    <string name="sync_error_portal">Portal tidak terjangkau. Periksa URL portal — biasanya diakhiri /c/.</string>
+    <string name="sync_error_session">Sesi portal kedaluwarsa. Silakan coba lagi.</string>
+    <string name="sync_error_auth">Server menolak login Anda. Periksa nama pengguna dan kata sandi.</string>
+    <string name="sync_error_not_found">Tidak ditemukan di server. Periksa URL.</string>
+    <string name="sync_error_server">Terjadi masalah pada server. Silakan coba lagi nanti.</string>
+    <string name="sync_error_secure">Koneksi aman gagal — sertifikat server mungkin tidak valid.</string>
+    <string name="sync_error_malformed_guide">Data panduan dari server tidak terbaca. Sebagian mungkin tetap termuat — coba lagi, atau periksa URL EPG.</string>
+    <string name="sync_error_guide_empty">Panduan ini kosong sekarang. Sumber mungkin belum menerbitkannya — coba lagi nanti.</string>
+    <string name="sync_error_guide_no_matching_channels">Tidak ada saluran panduan ini yang cocok dengan playlist Anda. Buka Panduan TV dan gunakan Cocokkan EPG Otomatis untuk memasangkan berdasarkan nama.</string>
+
+    <string name="common_minutes">Menit</string>
+    <string name="common_size_mb"><xliff:g id="size">%1$s</xliff:g> MB</string>
+    <string name="common_size_gb"><xliff:g id="size">%1$s</xliff:g> GB</string>
+    <string name="common_plus">+</string>
+    <string name="common_minus">–</string>
+    <string name="common_hide">Sembunyikan</string>
+    <string name="common_show">Tampilkan</string>
+    <string name="common_qr_code_companion_url">Kode QR untuk URL pendamping</string>
+
+    <string name="shell_rail_profile_line"><xliff:g id="playlist">%1$s</xliff:g> · ganti</string>
+    <string name="shell_rail_detail_last">Terakhir: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="shell_rail_detail_resume">Lanjutkan: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="shell_rail_detail_next">Berikutnya: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="shell_rail_detail_episode"><xliff:g id="series">%1$s</xliff:g> <xliff:g id="episode">%2$s</xliff:g></string>
+    <string name="shell_rail_detail_more">Pengaturan, favorit, cadangan</string>
+    <plurals name="shell_rail_detail_downloads">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> mengunduh · <xliff:g id="progress">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> mengunduh · <xliff:g id="progress">%2$s</xliff:g></item>
+    </plurals>
+    <string name="shell_now_playing_audio">Audio</string>
+    <string name="common_weather_degrees_city"><xliff:g id="temperature">%1$d</xliff:g>° <xliff:g id="city">%2$s</xliff:g></string>
+    <string name="common_dismiss">Tutup</string>
+    <string name="database_migration_title">Menjalankan migrasi basis data</string>
+    <string name="database_migration_body">Versi ini menyimpan saluran, film, dan serial Anda dalam format basis data baru. Ini terjadi sekali saja dan bisa memakan waktu hingga 2 menit pada playlist besar.</string>
+    <string name="database_migration_keep">Playlist, favorit, dan riwayat Anda tetap tersimpan. Tidak ada unduhan ulang. Jangan matikan TV atau tutup aplikasi.</string>
+    <string name="database_migration_keep_mobile">Playlist, favorit, dan riwayat Anda tetap tersimpan. Tidak ada unduhan ulang. Biarkan aplikasi tetap terbuka.</string>
+</resources>

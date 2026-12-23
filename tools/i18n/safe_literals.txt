@@ -19,12 +19,15 @@
 # category protocol: Stable protocol or comparison identifier.
 # category technical: Reviewed non-user-facing technical literal.
 
+1	locale	app/src/main/java/com/madentv/app/LocaleBoot.kt	id
+1	preference-key	app/src/main/java/com/madentv/app/LocaleBoot.kt	owntv_locale
+1	preference-key	app/src/main/java/com/madentv/app/LocaleBoot.kt	ui_language
 1	technical	app/src/main/java/com/madentv/app/MainActivity.kt	back
+1	protocol	app/src/main/java/com/madentv/app/MainActivity.kt	com.madentv.app.PIP
 1	technical	app/src/main/java/com/madentv/app/MainActivity.kt	forward
 1	uri	app/src/main/java/com/madentv/app/MainActivity.kt	open_player
 1	protocol	app/src/main/java/com/madentv/app/MainActivity.kt	pip_action
 1	protocol	app/src/main/java/com/madentv/app/MainActivity.kt	toggle
-1	protocol	app/src/main/java/com/madentv/app/MainActivity.kt	com.madentv.app.PIP
 1	technical	app/src/main/java/com/madentv/app/OwnTVMobileApp.kt	image_cache
 1	url	app/src/main/java/com/madentv/app/OwnTVMobileApp.kt	maden77/maden-tv
 1	protocol	app/src/main/java/com/madentv/app/cast/CastPlaybackEngine.kt	CAST
@@ -45,12 +48,12 @@
 2	mime	app/src/main/java/com/madentv/app/cast/CastRequest.kt	video/mp4
 1	mime	app/src/main/java/com/madentv/app/cast/CastRequest.kt	video/webm
 1	mime	app/src/main/java/com/madentv/app/cast/CastRequest.kt	video/x-matroska
-1	preference-key	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	owntv_playback
 1	technical	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	com.madentv.app.AUDIO_ONLY
 1	technical	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	com.madentv.app.SKIP_BACK
 1	technical	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	com.madentv.app.SKIP_FORWARD
 1	protocol	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	com.madentv.app.STOP
 1	protocol	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	com.madentv.app.TOGGLE
+1	preference-key	app/src/main/java/com/madentv/app/playback/PlaybackService.kt	owntv_playback
 1	technical	app/src/main/java/com/madentv/app/reminder/ReminderNotifier.kt	owntv_reminders
 1	empty	app/src/main/java/com/madentv/app/reminder/ReminderPrompt.kt	\0
 1	empty	app/src/main/java/com/madentv/app/ui/LocalizedContent.kt	\0
@@ -484,7 +487,12 @@
 1	technical	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsHomePage.kt	rows
 1	technical	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsHomePage.kt	trending
 4	empty	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	\0
+1	locale	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	Bahasa Indonesia
+1	locale	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	Indonesian
+1	locale	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	Latn
 1	technical	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	help
+3	locale	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	id
+1	locale	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	in
 1	technical	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	languages
 1	technical	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLanguagePage.kt	search
 2	empty	app/src/main/java/com/madentv/app/ui/screens/settings/SettingsLayoutPages.kt	\0

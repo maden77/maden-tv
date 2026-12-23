@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Indonesia: baris Pengaturan yang paling sering terlihat. Sisanya fallback ke Inggris. -->
+<resources>
+    <string name="settings_language">Bahasa</string>
+    <string name="settings_language_description">Bahasa tampilan aplikasi</string>
+    <string name="settings_language_system_default">Bawaan sistem</string>
+    <string name="settings_language_system_default_description">Mengikuti bahasa perangkat</string>
+    <string name="settings_language_device">Bahasa perangkat</string>
+    <string name="settings_language_search_hint">Cari bahasa…</string>
+    <string name="settings_language_coverage">%1$d%%</string>
+    <string name="settings_language_help_translate">Bantu terjemahkan ke bahasa Anda</string>
+    <string name="settings_language_contribution_description">Pindai kode QR atau buka tautan untuk memilih bahasa yang tersedia dan berkontribusi di seluruh komponen terjemahan.</string>
+    <string name="settings_language_request_workflow">Ingin menambah bahasa yang belum ada? Buat permintaan bahasa terlebih dahulu. Pengelola akan mendaftarkannya dan menyiapkan berkas terjemahan dasar; begitu muncul di Hosted Weblate, Anda bisa mulai berkontribusi.</string>
+    <string name="settings_language_request_new">Minta bahasa baru</string>
+    <string name="settings_language_contribution_qr_description">Kode QR untuk ringkasan proyek terjemahan</string>
+    <string name="settings_language_contribution_qr_failed">Kode QR tidak bisa dibuat. Gunakan tautan di bawah.</string>
+    <string name="settings_language_contribution_copy">Salin tautan</string>
+    <string name="settings_language_contribution_copied">Tautan disalin</string>
+    <string name="settings_language_contribution_open_failed">Tautan tidak bisa dibuka. Salin sebagai gantinya.</string>
+    <string name="settings_language_contribution_copy_failed">Tautan tidak bisa disalin. Baca atau ketik URL di atas.</string>
+
+    <string name="settings_theme">Tema</string>
+    <string name="settings_theme_description">Terang, gelap, atau mengikuti sistem</string>
+    <string name="settings_theme_system">Sistem</string>
+    <string name="settings_theme_light">Terang</string>
+    <string name="settings_theme_dark">Gelap</string>
+    <string name="settings_appearance_group">Tampilan</string>
+    <string name="settings_group_app">Aplikasi</string>
+    <string name="settings_group_quick">Cepat</string>
+    <string name="settings_group_watching_recording">Tonton &amp; rekam</string>
+    <string name="settings_group_sound_subtitles">Suara &amp; subtitle</string>
+    <string name="settings_group_layout">Tata letak</string>
+    <string name="settings_group_network">Jaringan</string>
+    <string name="settings_group_sources">Sumber &amp; panduan</string>
+    <string name="settings_group_content_metadata">Konten &amp; metadata</string>
+
+    <string name="settings_app_startup">Saat aplikasi dibuka</string>
+    <string name="settings_app_startup_description">Yang dibuka aplikasi saat mulai</string>
+    <string name="settings_startup_home">Beranda</string>
+    <string name="settings_startup_last_channel">Saluran terakhir</string>
+    <string name="settings_startup_last_channel_guide">Saluran terakhir · Panduan TV</string>
+    <string name="settings_startup_last_channel_live">Saluran terakhir · TV Langsung</string>
+    <string name="settings_startup_favorites">Langsung · Favorit</string>
+    <string name="settings_startup_specific_channel">Saluran tertentu</string>
+
+    <string name="settings_check_updates">Periksa pembaruan</string>
+    <string name="settings_line_check_updates">Dapatkan versi terbaru dari GitHub</string>
+    <string name="settings_line_home">Pilih, urutkan ulang, dan saring baris</string>
+    <string name="settings_loading">Memuat…</string>
+    <string name="settings_live">Langsung</string>
+    <string name="settings_movies">Film</string>
+    <string name="settings_series">Serial</string>
+    <string name="settings_playlists">Playlist</string>
+    <string name="settings_sources_title">Sumber</string>
+    <string name="settings_epg_sources_title">Sumber EPG</string>
+    <string name="settings_no_settings_match">Tidak ada pengaturan yang cocok dengan “%1$s”</string>
+    <string name="settings_try_again">Coba lagi</string>
+    <string name="settings_close">Tutup</string>
+
+    <string name="settings_data_saver">Hemat data</string>
+    <string name="settings_data_saver_description">Jangan streaming lewat data seluler</string>
+    <string name="settings_downloads_wifi_only">Unduh hanya lewat Wi-Fi</string>
+    <string name="settings_downloads_wifi_only_description">Tunggu Wi-Fi alih-alih memakai data seluler</string>
+    <string name="settings_external_player">Pemutar eksternal</string>
+    <string name="settings_external_player_description">Pilih bagian mana yang dibuka di aplikasi eksternal.</string>
+    <string name="recording_settings_group">Rekaman</string>
+    <string name="settings_record_watching">Rekam yang sedang saya tonton</string>
+    <string name="settings_record_watching_keep_off">Biarkan mati</string>
+    <string name="settings_record_watching_turn_on">Nyalakan</string>
+</resources>

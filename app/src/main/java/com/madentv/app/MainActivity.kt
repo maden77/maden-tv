@@ -121,7 +121,7 @@ open class MainActivity : FragmentActivity() {
      */
     override fun attachBaseContext(newBase: android.content.Context) {
         super.attachBaseContext(newBase)
-        val locales = AppLocale.wrap(newBase, LocaleStore.from(newBase).readBlocking()).resources.configuration.locales
+        val locales = AppLocale.wrap(newBase, LocaleBoot.effectiveTag(newBase)).resources.configuration.locales
         applyOverrideConfiguration(android.content.res.Configuration().apply { setLocales(locales) })
     }
 

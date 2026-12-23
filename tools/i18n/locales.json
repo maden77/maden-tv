@@ -473,8 +473,8 @@
     "script": "Latn",
     "rtl": false,
     "tier": 2,
-    "packaged": false,
-    "pickerVisible": false
+    "packaged": true,
+    "pickerVisible": true
   },
   {
     "id": "lv",

@@ -27,4 +27,17 @@
     <issue id="AppBundleLocaleChanges">
         <ignore path="src/main/java/com/madentv/app/MainActivity.kt" />
     </issue>
+
+    <!-- Bahasa Indonesia strings are supplied by this app module while the English keys they
+         translate live in the core AAR; lint skips library manifests, so it cannot see those
+         declarations and flags translator-owned strings as extra/unused. Suppress only here. -->
+    <issue id="ExtraTranslation">
+        <ignore path="src/main/res/values-in/*.xml" />
+    </issue>
+    <issue id="MissingDefaultResource">
+        <ignore path="src/main/res/values-in/*.xml" />
+    </issue>
+    <issue id="UnusedResources">
+        <ignore path="src/main/res/values-in/*.xml" />
+    </issue>
 </lint>

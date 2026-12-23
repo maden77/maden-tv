@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Indonesia: langkah pertama menyiapkan sumber. -->
+<resources>
+    <string name="setup_import">Impor</string>
+    <string name="setup_m3u">M3U / M3U8</string>
+    <string name="setup_stalker_mac">Stalker (MAC)</string>
+    <string name="setup_xtream">Xtream</string>
+    <string name="setup_from_phone">Jarak jauh</string>
+    <string name="setup_use_other_profile_playlists">Pakai playlist profil lain</string>
+    <string name="setup_default_playlist">Playlist bawaan</string>
+    <string name="setup_auto_refresh_title">Segarkan otomatis</string>
+    <string name="setup_auto_refresh_description">Mati, saat mulai, atau ketika data usang</string>
+    <string name="setup_phone_card_line">Isi formulir lewat browser di perangkat lain — cara tercepat</string>
+</resources>

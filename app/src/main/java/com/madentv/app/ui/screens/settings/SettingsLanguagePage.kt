@@ -68,7 +68,7 @@ fun SettingsLanguagePage(
     var query by remember { mutableStateOf("") }
     var helpSheet by remember { mutableStateOf(false) }
 
-    val rows = remember { SupportedLocales.pickerRows.sortedBy { it.englishName.lowercase(Locale.ROOT) } }
+    val rows = remember { (SupportedLocales.pickerRows + IndonesianForkLocale).sortedBy { it.englishName.lowercase(Locale.ROOT) } }
     val needle = query.trim()
     val matches = remember(needle) { rows.filter { it.matches(needle) } }
     val systemLabel = stringResource(R.string.settings_language_system_default)
@@ -141,6 +141,27 @@ private fun SupportedLocale.matches(needle: String): Boolean =
         endonym.contains(needle, true) ||
         englishName.contains(needle, true) ||
         languageTag.contains(needle, true)
+
+/**
+ * Bahasa Indonesia supplied by this fork's app-module resources (`values-in`). Core's
+ * `SupportedLocales.pickerRows` filters the catalogue's `id` entry out (packaged=false,
+ * pickerVisible=false), so the row is added here; choosing it persists tag `id` through
+ * [LocaleStore.set] exactly like a packaged locale. Coverage chips are hidden for tier 2.
+ */
+private val IndonesianForkLocale = SupportedLocale(
+    id = "id",
+    languageTag = "id",
+    resourceQualifier = "in",
+    weblateCode = "id",
+    englishName = "Indonesian",
+    endonym = "Bahasa Indonesia",
+    script = "Latn",
+    rtl = false,
+    tier = 2,
+    packaged = true,
+    pickerVisible = true,
+    coverage = 45,
+)
 
 @Composable
 private fun LanguageRow(

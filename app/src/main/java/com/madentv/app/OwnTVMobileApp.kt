@@ -25,7 +25,6 @@ import tv.own.owntv.core.di.coreModule
 import tv.own.owntv.core.di.dataModule
 import tv.own.owntv.core.di.databaseModule
 import tv.own.owntv.core.i18n.AppLocale
-import tv.own.owntv.core.i18n.LocaleStore
 import tv.own.owntv.core.sync.work.KoinWorkerFactory
 import tv.own.owntv.core.util.CrashRecorder
 import com.madentv.app.di.downloadsModule
@@ -58,7 +57,7 @@ class OwnTVMobileApp : Application(), androidx.work.Configuration.Provider {
      * SharedPreferences-backed store, because DataStore cannot be read here.
      */
     override fun attachBaseContext(base: Context) {
-        val tag = LocaleStore.from(base).readBlocking()
+        val tag = LocaleBoot.effectiveTag(base)
         AppLocale.applyGlobally(tag)
         super.attachBaseContext(AppLocale.wrap(base, tag))
     }
@@ -66,7 +65,7 @@ class OwnTVMobileApp : Application(), androidx.work.Configuration.Provider {
     /** Re-apply the selection after the framework's process-level reset on a configuration change. */
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
-        AppLocale.applyGlobally(LocaleStore.from(this).readBlocking())
+        AppLocale.applyGlobally(LocaleBoot.effectiveTag(this))
     }
 
     override fun onCreate() {
