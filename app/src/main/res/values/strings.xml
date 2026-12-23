@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher label for this fork. Core library ships its own app_name; the app module's
+         default resource wins at merge time so the home-screen name reads maden-tv. -->
+    <string name="app_name">maden-tv</string>
+</resources>
