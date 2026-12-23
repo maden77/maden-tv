@@ -48,7 +48,7 @@ dependencyResolutionManagement {
 //   owntv.corePath=E:/MEGA/CODE/AI/OwnTV_Suite/OwnTV_Core
 providers.gradleProperty("owntv.corePath").orNull?.takeIf { it.isNotBlank() }?.let { includeBuild(it) }
 
-rootProject.name = "OwnTVMobile"
+rootProject.name = "maden-tv"
 include(":app")
 // Records the baseline profile against :app. Never built by CI — recording needs a real device.
 include(":baselineprofile")

@@ -33,7 +33,7 @@ android {
     // Distinct from the TV app's tv.own.owntv, so both install side by side on one device and each
     // keeps its own data. This value can never change after the first release — the launcher label
     // and icon can.
-    namespace = "tv.own.owntv.mobile"
+    namespace = "com.madentv.app"
     compileSdk {
         version = release(37)
     }
@@ -47,7 +47,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "tv.own.owntv.mobile"
+        applicationId = "com.madentv.app"
         minSdk = 26
         targetSdk = 36
         // CI injects these from the git tag, exactly as in the TV app. The fallbacks are only used
@@ -355,7 +355,7 @@ dependencies {
     implementation(libs.coil.network.okhttp)
 
     // Casting. The sender half only: the Chromecast decodes the stream itself, so nothing of the
-    // playback engine crosses over — see tv.own.owntv.mobile.cast.
+    // playback engine crosses over — see com.madentv.app.cast.
     implementation(libs.play.services.cast.framework)
     implementation(libs.androidx.mediarouter)
 

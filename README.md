@@ -23,8 +23,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ahXN00/OwnTV_Mobile/actions/workflows/android.yml">
-    <img alt="Android CI" src="https://github.com/ahXN00/OwnTV_Mobile/actions/workflows/android.yml/badge.svg">
+  <a href="https://github.com/maden77/maden-tv/actions/workflows/android.yml">
+    <img alt="Android CI" src="https://github.com/maden77/maden-tv/actions/workflows/android.yml/badge.svg">
   </a>
 </p>
 
@@ -180,7 +180,7 @@ database is versioned, it is [over there](https://github.com/ahXN00/OwnTV_Core).
 
 ```
 app/                     the phone & tablet UI: navigation, screens, player chrome
-  src/main/java/tv/own/owntv/mobile/
+  src/main/java/com/madentv/app/
     ui/screens/          home · live · library · guide · search · downloads ·
                          recordings · multiview · settings
     ui/stage/            the Stage parts every screen is built from (buttons, rows, fields, glass)
@@ -203,7 +203,7 @@ extras/                  logos, credits artwork, and the TV parity checklist
 ## 📥 Installing
 
 Distribution is **sideloaded** while the app is pre-release: download the APK from the
-[Releases page](https://github.com/ahXN00/OwnTV_Mobile/releases) and install it. Each release
+[Releases page](https://github.com/maden77/maden-tv/releases) and install it. Each release
 carries an arm APK and an `x86_64` one for emulators.
 
 The app checks for a new release itself — on startup if you let it, or from **Settings → App →
@@ -216,8 +216,8 @@ still ask you to allow installs from OwnTV the first time.
 ## 🛠️ Building & running
 
 ```bash
-git clone https://github.com/ahXN00/OwnTV_Mobile.git
-cd OwnTV_Mobile
+git clone https://github.com/maden77/maden-tv.git
+cd maden-tv
 ./gradlew :app:assembleStandardDebug
 ```
 

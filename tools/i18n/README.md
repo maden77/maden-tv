@@ -48,7 +48,7 @@ merge-base comparison and nothing else. Two failure kinds, two fixes:
 ```sh
 # UNCLASSIFIED — a literal exists in code but in neither reviewed file.
 python3 tools/i18n/check_hardcoded_strings.py classify-safe \
-    --path app/src/main/java/tv/own/owntv/mobile/example.kt --text 'SELECT 1' --category sql
+    --path app/src/main/java/com/madentv/app/example.kt --text 'SELECT 1' --category sql
 
 # STALE CLASSIFICATION — a classified literal was edited or deleted in code.
 python3 tools/i18n/check_hardcoded_strings.py prune-safe

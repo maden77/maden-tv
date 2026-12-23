@@ -19,12 +19,12 @@
     <!-- Both surfaces are created only from code, with their engine passed in, and never inflated
          from XML, so the tooling constructors lint asks for would have no caller. -->
     <issue id="ViewConstructor">
-        <ignore path="src/main/java/tv/own/owntv/mobile/ui/player/VideoStage.kt" />
+        <ignore path="src/main/java/com/madentv/app/ui/player/VideoStage.kt" />
     </issue>
 
     <!-- The app is distributed as APKs (assembleRelease / assembleDebug), never as an app bundle, so
          there are no language splits and every locale is already inside the APK. -->
     <issue id="AppBundleLocaleChanges">
-        <ignore path="src/main/java/tv/own/owntv/mobile/MainActivity.kt" />
+        <ignore path="src/main/java/com/madentv/app/MainActivity.kt" />
     </issue>
 </lint>

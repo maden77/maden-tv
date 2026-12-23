@@ -357,7 +357,7 @@ eye and to nothing else, so selection is announced.
 | Networking / images | OkHttp 5 · Coil 3.6.2 |
 | Casting | Google Cast 22.3.1 + MediaRouter |
 | Camera / QR | CameraX 1.6.2 + ZXing (pairing for local sync) |
-| SDK | `minSdk 26`, `targetSdk 36`, `compileSdk 37`, `applicationId tv.own.owntv.mobile` |
+| SDK | `minSdk 26`, `targetSdk 36`, `compileSdk 37`, `applicationId com.madentv.app` |
 
 `applicationId` differs from the television's on purpose, so both install side by side on one device
 and each keeps its own data. Both apps sign with the **same keystore** — a certificate is stable per
@@ -373,7 +373,7 @@ and each keeps its own data. Both apps sign with the **same keystore** — a cer
 |---|---|
 | **[OwnTV_Core](https://github.com/ahXN00/OwnTV_Core)** | Database, sync, EPG, backup, profiles, downloads, recording, settings storage, both engines, all strings |
 | **[OwnTV](https://github.com/ahXN00/OwnTV)** | The Android TV interface |
-| **[OwnTV_Mobile](https://github.com/ahXN00/OwnTV_Mobile)** | This app — the phone and tablet interface |
+| **[maden-tv](https://github.com/maden77/maden-tv)** | This app — the phone and tablet interface |
 
 A core change is made in core, verified against the television before it is released, and taken here
 by an automatic pin-bump pull request. Nothing is worked around locally: a workaround here is a bug
@@ -382,7 +382,7 @@ the television will hit again.
 ### 10.2 This repository's shape
 
 ```
-app/src/main/java/tv/own/owntv/mobile/
+app/src/main/java/com/madentv/app/
 ├── ui/screens/      home · live · library · guide · search · downloads ·
 │                    recordings · multiview · settings
 ├── ui/player/       the full-screen player, gestures, sheets, mini players

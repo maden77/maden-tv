@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "tv.own.owntv.mobile.baselineprofile"
+    namespace = "com.madentv.app.baselineprofile"
     compileSdk {
         version = release(37)
     }
